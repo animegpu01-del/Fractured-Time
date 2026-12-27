@@ -1,0 +1,41 @@
+# FRACTURED TIME - Git ignores (Godot 4.8 project)
+
+# Godot 4+ import cache, editor state and generated files
+.godot/
+/android/
+*.translation
+
+# Legacy / export output folders
+.import/
+export/
+export_presets.cfg
+*.pck
+*.zip
+
+# Mono / C# (not used by this project, kept for safety)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Python bytecode from the optional regeneration tools in tools/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS / editor / temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+.vscode/
+.idea/
+
+# Local logs
+*.log
+
+# NOTE: *.import and *.uid files ARE committed on purpose so Godot keeps
+# stable resource UIDs and import settings; only the .godot/ cache is ignored.

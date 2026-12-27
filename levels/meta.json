@@ -1,0 +1,125 @@
+{
+ "bosses": {
+  "hollow_king": {
+   "name": "The Hollow King",
+   "region": "forgotten",
+   "hp": 420,
+   "phase2": 0.5,
+   "attacks": [
+    "cleave",
+    "dash",
+    "spectral_blades"
+   ],
+   "desc": "A crown with no head beneath it. The last ruler of the Forgotten Kingdom, kept alive by a core of stolen time.",
+   "music": "boss_forgotten"
+  },
+  "root_mother": {
+   "name": "The Root Mother",
+   "region": "forest",
+   "hp": 520,
+   "phase2": 0.5,
+   "attacks": [
+    "bough_slam",
+    "spore_storm",
+    "root_spikes"
+   ],
+   "desc": "The first tree of the Eternal Forest, corrupted by spores and grief. Her roots remember every trespass.",
+   "music": "boss_forest"
+  },
+  "iron_devourer": {
+   "name": "The Iron Devourer",
+   "region": "depths",
+   "hp": 640,
+   "phase2": 0.5,
+   "attacks": [
+    "claw_sweep",
+    "flame_breath",
+    "eruption"
+   ],
+   "desc": "A furnace-golem that eats time-blessed steel. Its boilers burn with the fires of the Burning Depths.",
+   "music": "boss_depths"
+  },
+  "frost_widow": {
+   "name": "The Frost Widow",
+   "region": "frozen",
+   "hp": 760,
+   "phase2": 0.5,
+   "attacks": [
+    "scythe_sweep",
+    "shard_fan",
+    "blizzard"
+   ],
+   "desc": "Queen of the Frozen Era, frozen at the instant of her coronation. Her brood still sleeps in the ice of her sac.",
+   "music": "boss_frozen"
+  },
+  "abyssal_saint": {
+   "name": "The Abyssal Saint",
+   "region": "drowned",
+   "hp": 880,
+   "phase2": 0.5,
+   "attacks": [
+    "crozier_sweep",
+    "tide_vortex",
+    "bubble_barrage"
+   ],
+   "desc": "A drowned saint who bargained with what lies beneath the Drowned City. Her mask hides a tide that never rests.",
+   "music": "boss_drowned"
+  },
+  "timeless_one": {
+   "name": "The Timeless One",
+   "region": "fractured",
+   "hp": 1020,
+   "phase2": 0.5,
+   "attacks": [
+    "blade_sweep",
+    "clock_stop",
+    "shard_rain"
+   ],
+   "desc": "A nameless watcher of the Fractured Realm. It wears a clock for a face and time for a body, and it does not forgive.",
+   "music": "boss_fractured"
+  },
+  "eternal_king": {
+   "name": "The Eternal King",
+   "region": "lasthour",
+   "hp": 1280,
+   "phase2": 0.5,
+   "attacks": [
+    "greatsword_sweep",
+    "final_hour",
+    "hour_blades"
+   ],
+   "desc": "The Hollow King unmasked - sovereign of the Last Hour, who broke time to rule it forever. End his hour.",
+   "music": "boss_lasthour"
+  }
+ },
+ "regions": [
+  {
+   "key": "forgotten",
+   "name": "Forgotten Kingdom"
+  },
+  {
+   "key": "forest",
+   "name": "Eternal Forest"
+  },
+  {
+   "key": "depths",
+   "name": "Burning Depths"
+  },
+  {
+   "key": "frozen",
+   "name": "Frozen Era"
+  },
+  {
+   "key": "drowned",
+   "name": "Drowned City"
+  },
+  {
+   "key": "fractured",
+   "name": "Fractured Realm"
+  },
+  {
+   "key": "lasthour",
+   "name": "Last Hour"
+  }
+ ]
+}

@@ -1,0 +1,5077 @@
+{
+ "title": "FRACTURED TIME - Pixel Art Library",
+ "version": "1.0",
+ "reference_resolution": [
+  320,
+  180
+ ],
+ "runtime_resolution": [
+  640,
+  360
+ ],
+ "pixel_art": "100% original procedural pixel art generated with the FRACTURED TIME art pipeline (Python + strict pixel Canvas), authored as genuine Pixelorama 1.2.5 pxo_version 8 editable projects and exported PNG spritesheets. Custom pixel TTF built with fontTools.",
+ "palette_colors": 256,
+ "counts": {
+  "Characters": 23,
+  "Enemies": 21,
+  "Bosses": 7,
+  "Tilesets": 7,
+  "Backgrounds": 7,
+  "Items": 21,
+  "Armor": 3,
+  "Weapons": 3,
+  "Effects": 17,
+  "UI": 58
+ },
+ "assets": [
+  {
+   "id": "Characters/NOX/idle",
+   "name": "NOX - idle",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/idle.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/idle.pxo",
+   "preview": "Animation_Previews/Characters/NOX/idle.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 8,
+   "cols": 8,
+   "sheet_cols": 8,
+   "sheet_rows": 1,
+   "fps": 8,
+   "tags": [
+    [
+     "loop",
+     1,
+     8
+    ]
+   ],
+   "title": "NOX - idle",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/walk",
+   "name": "NOX - walk",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/walk.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/walk.pxo",
+   "preview": "Animation_Previews/Characters/NOX/walk.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 8,
+   "cols": 8,
+   "sheet_cols": 8,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [
+    [
+     "loop",
+     1,
+     8
+    ]
+   ],
+   "title": "NOX - walk",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/run",
+   "name": "NOX - run",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/run.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/run.pxo",
+   "preview": "Animation_Previews/Characters/NOX/run.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 8,
+   "cols": 8,
+   "sheet_cols": 8,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [
+    [
+     "loop",
+     1,
+     8
+    ]
+   ],
+   "title": "NOX - run",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/jump",
+   "name": "NOX - jump",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/jump.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/jump.pxo",
+   "preview": "Animation_Previews/Characters/NOX/jump.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [],
+   "title": "NOX - jump",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/fall",
+   "name": "NOX - fall",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/fall.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/fall.pxo",
+   "preview": "Animation_Previews/Characters/NOX/fall.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "NOX - fall",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/double_jump",
+   "name": "NOX - double_jump",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/double_jump.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/double_jump.pxo",
+   "preview": "Animation_Previews/Characters/NOX/double_jump.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 14,
+   "tags": [],
+   "title": "NOX - double_jump",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/landing",
+   "name": "NOX - landing",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/landing.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/landing.pxo",
+   "preview": "Animation_Previews/Characters/NOX/landing.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 14,
+   "tags": [],
+   "title": "NOX - landing",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/dash",
+   "name": "NOX - dash",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/dash.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/dash.pxo",
+   "preview": "Animation_Previews/Characters/NOX/dash.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 14,
+   "tags": [],
+   "title": "NOX - dash",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/sword_attack",
+   "name": "NOX - sword_attack",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/sword_attack.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/sword_attack.pxo",
+   "preview": "Animation_Previews/Characters/NOX/sword_attack.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 16,
+   "tags": [],
+   "title": "NOX - sword_attack",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/sword_combo",
+   "name": "NOX - sword_combo",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/sword_combo.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/sword_combo.pxo",
+   "preview": "Animation_Previews/Characters/NOX/sword_combo.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 12,
+   "cols": 12,
+   "sheet_cols": 12,
+   "sheet_rows": 1,
+   "fps": 16,
+   "tags": [],
+   "title": "NOX - sword_combo",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/damage",
+   "name": "NOX - damage",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/damage.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/damage.pxo",
+   "preview": "Animation_Previews/Characters/NOX/damage.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 3,
+   "cols": 3,
+   "sheet_cols": 3,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [],
+   "title": "NOX - damage",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/death",
+   "name": "NOX - death",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/death.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/death.pxo",
+   "preview": "Animation_Previews/Characters/NOX/death.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 8,
+   "cols": 8,
+   "sheet_cols": 8,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [],
+   "title": "NOX - death",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/respawn",
+   "name": "NOX - respawn",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/respawn.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/respawn.pxo",
+   "preview": "Animation_Previews/Characters/NOX/respawn.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 9,
+   "cols": 9,
+   "sheet_cols": 9,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [],
+   "title": "NOX - respawn",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/time_freeze",
+   "name": "NOX - time_freeze",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/time_freeze.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/time_freeze.pxo",
+   "preview": "Animation_Previews/Characters/NOX/time_freeze.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [],
+   "title": "NOX - time_freeze",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/time_rewind",
+   "name": "NOX - time_rewind",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/time_rewind.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/time_rewind.pxo",
+   "preview": "Animation_Previews/Characters/NOX/time_rewind.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [],
+   "title": "NOX - time_rewind",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/time_break",
+   "name": "NOX - time_break",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/time_break.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/time_break.pxo",
+   "preview": "Animation_Previews/Characters/NOX/time_break.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [],
+   "title": "NOX - time_break",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/NOX/time_shift",
+   "name": "NOX - time_shift",
+   "category": "Characters/NOX",
+   "png": "Characters/NOX/time_shift.png",
+   "pxo": "Editable_PXO_Projects/Characters/NOX/time_shift.pxo",
+   "preview": "Animation_Previews/Characters/NOX/time_shift.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [],
+   "title": "NOX - time_shift",
+   "character": "NOX"
+  },
+  {
+   "id": "Characters/LYRA/lyra_idle",
+   "name": "LYRA - idle",
+   "category": "Characters/LYRA",
+   "png": "Characters/LYRA/lyra_idle.png",
+   "pxo": "Editable_PXO_Projects/Characters/LYRA/lyra_idle.pxo",
+   "preview": "Animation_Previews/Characters/LYRA/lyra_idle.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 8,
+   "tags": [
+    [
+     "loop",
+     1,
+     6
+    ]
+   ],
+   "title": "LYRA - idle",
+   "character": "LYRA"
+  },
+  {
+   "id": "Characters/LYRA/lyra_walk",
+   "name": "LYRA - walk",
+   "category": "Characters/LYRA",
+   "png": "Characters/LYRA/lyra_walk.png",
+   "pxo": "Editable_PXO_Projects/Characters/LYRA/lyra_walk.pxo",
+   "preview": "Animation_Previews/Characters/LYRA/lyra_walk.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [
+    [
+     "loop",
+     1,
+     6
+    ]
+   ],
+   "title": "LYRA - walk",
+   "character": "LYRA"
+  },
+  {
+   "id": "Characters/LYRA/lyra_cast",
+   "name": "LYRA - cast",
+   "category": "Characters/LYRA",
+   "png": "Characters/LYRA/lyra_cast.png",
+   "pxo": "Editable_PXO_Projects/Characters/LYRA/lyra_cast.pxo",
+   "preview": "Animation_Previews/Characters/LYRA/lyra_cast.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [],
+   "title": "LYRA - cast",
+   "character": "LYRA"
+  },
+  {
+   "id": "Characters/NPCs/Blacksmith/blacksmith_idle",
+   "name": "Blacksmith - idle",
+   "category": "Characters/NPCs/Blacksmith",
+   "png": "Characters/NPCs/Blacksmith/blacksmith_idle.png",
+   "pxo": "Editable_PXO_Projects/Characters/NPCs/Blacksmith/blacksmith_idle.pxo",
+   "preview": "Animation_Previews/Characters/NPCs/Blacksmith/blacksmith_idle.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Blacksmith - idle",
+   "character": "Blacksmith"
+  },
+  {
+   "id": "Characters/NPCs/Lost_Merchant/merchant_idle",
+   "name": "Lost Merchant - idle",
+   "category": "Characters/NPCs/Lost_Merchant",
+   "png": "Characters/NPCs/Lost_Merchant/merchant_idle.png",
+   "pxo": "Editable_PXO_Projects/Characters/NPCs/Lost_Merchant/merchant_idle.pxo",
+   "preview": "Animation_Previews/Characters/NPCs/Lost_Merchant/merchant_idle.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Lost Merchant - idle",
+   "character": "Lost Merchant"
+  },
+  {
+   "id": "Characters/NPCs/Last_Knight/last_knight_idle",
+   "name": "Last Knight - idle",
+   "category": "Characters/NPCs/Last_Knight",
+   "png": "Characters/NPCs/Last_Knight/last_knight_idle.png",
+   "pxo": "Editable_PXO_Projects/Characters/NPCs/Last_Knight/last_knight_idle.pxo",
+   "preview": "Animation_Previews/Characters/NPCs/Last_Knight/last_knight_idle.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Last Knight - idle",
+   "character": "Last Knight"
+  },
+  {
+   "id": "Enemies/Forgotten_Kingdom/hollow_squire",
+   "name": "Hollow Squire",
+   "category": "Enemies/Forgotten_Kingdom",
+   "png": "Enemies/Forgotten_Kingdom/hollow_squire.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Forgotten_Kingdom/hollow_squire.pxo",
+   "preview": "Animation_Previews/Enemies/Forgotten_Kingdom/hollow_squire.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Hollow Squire",
+   "region": "forgotten",
+   "ai": "walker",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Forgotten_Kingdom/grave_moth",
+   "name": "Grave Moth",
+   "category": "Enemies/Forgotten_Kingdom",
+   "png": "Enemies/Forgotten_Kingdom/grave_moth.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Forgotten_Kingdom/grave_moth.pxo",
+   "preview": "Animation_Previews/Enemies/Forgotten_Kingdom/grave_moth.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Grave Moth",
+   "region": "forgotten",
+   "ai": "flyer_bomber",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Forgotten_Kingdom/bone_archer",
+   "name": "Bone Archer",
+   "category": "Enemies/Forgotten_Kingdom",
+   "png": "Enemies/Forgotten_Kingdom/bone_archer.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Forgotten_Kingdom/bone_archer.pxo",
+   "preview": "Animation_Previews/Enemies/Forgotten_Kingdom/bone_archer.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Bone Archer",
+   "region": "forgotten",
+   "ai": "shooter",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Eternal_Forest/thorn_crawler",
+   "name": "Thorn Crawler",
+   "category": "Enemies/Eternal_Forest",
+   "png": "Enemies/Eternal_Forest/thorn_crawler.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Eternal_Forest/thorn_crawler.pxo",
+   "preview": "Animation_Previews/Enemies/Eternal_Forest/thorn_crawler.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Thorn Crawler",
+   "region": "forest",
+   "ai": "walker",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Eternal_Forest/spore_wisp",
+   "name": "Spore Wisp",
+   "category": "Enemies/Eternal_Forest",
+   "png": "Enemies/Eternal_Forest/spore_wisp.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Eternal_Forest/spore_wisp.pxo",
+   "preview": "Animation_Previews/Enemies/Eternal_Forest/spore_wisp.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Spore Wisp",
+   "region": "forest",
+   "ai": "shooter_flyer",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Eternal_Forest/root_sentinel",
+   "name": "Root Sentinel",
+   "category": "Enemies/Eternal_Forest",
+   "png": "Enemies/Eternal_Forest/root_sentinel.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Eternal_Forest/root_sentinel.pxo",
+   "preview": "Animation_Previews/Enemies/Eternal_Forest/root_sentinel.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Root Sentinel",
+   "region": "forest",
+   "ai": "heavy",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Burning_Depths/magma_hound",
+   "name": "Magma Hound",
+   "category": "Enemies/Burning_Depths",
+   "png": "Enemies/Burning_Depths/magma_hound.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Burning_Depths/magma_hound.pxo",
+   "preview": "Animation_Previews/Enemies/Burning_Depths/magma_hound.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Magma Hound",
+   "region": "depths",
+   "ai": "charger",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Burning_Depths/ash_wraith",
+   "name": "Ash Wraith",
+   "category": "Enemies/Burning_Depths",
+   "png": "Enemies/Burning_Depths/ash_wraith.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Burning_Depths/ash_wraith.pxo",
+   "preview": "Animation_Previews/Enemies/Burning_Depths/ash_wraith.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Ash Wraith",
+   "region": "depths",
+   "ai": "shooter_flyer",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Burning_Depths/forge_golem",
+   "name": "Forge Golem",
+   "category": "Enemies/Burning_Depths",
+   "png": "Enemies/Burning_Depths/forge_golem.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Burning_Depths/forge_golem.pxo",
+   "preview": "Animation_Previews/Enemies/Burning_Depths/forge_golem.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Forge Golem",
+   "region": "depths",
+   "ai": "heavy",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Frozen_Era/ice_shardling",
+   "name": "Ice Shardling",
+   "category": "Enemies/Frozen_Era",
+   "png": "Enemies/Frozen_Era/ice_shardling.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Frozen_Era/ice_shardling.pxo",
+   "preview": "Animation_Previews/Enemies/Frozen_Era/ice_shardling.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Ice Shardling",
+   "region": "frozen",
+   "ai": "shooter",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Frozen_Era/frost_bat",
+   "name": "Frost Bat",
+   "category": "Enemies/Frozen_Era",
+   "png": "Enemies/Frozen_Era/frost_bat.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Frozen_Era/frost_bat.pxo",
+   "preview": "Animation_Previews/Enemies/Frozen_Era/frost_bat.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Frost Bat",
+   "region": "frozen",
+   "ai": "flyer_dive",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Frozen_Era/glacial_knight",
+   "name": "Glacial Knight",
+   "category": "Enemies/Frozen_Era",
+   "png": "Enemies/Frozen_Era/glacial_knight.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Frozen_Era/glacial_knight.pxo",
+   "preview": "Animation_Previews/Enemies/Frozen_Era/glacial_knight.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Glacial Knight",
+   "region": "frozen",
+   "ai": "heavy",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Drowned_City/drowned_thrall",
+   "name": "Drowned Thrall",
+   "category": "Enemies/Drowned_City",
+   "png": "Enemies/Drowned_City/drowned_thrall.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Drowned_City/drowned_thrall.pxo",
+   "preview": "Animation_Previews/Enemies/Drowned_City/drowned_thrall.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Drowned Thrall",
+   "region": "drowned",
+   "ai": "walker",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Drowned_City/abyss_jelly",
+   "name": "Abyss Jelly",
+   "category": "Enemies/Drowned_City",
+   "png": "Enemies/Drowned_City/abyss_jelly.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Drowned_City/abyss_jelly.pxo",
+   "preview": "Animation_Previews/Enemies/Drowned_City/abyss_jelly.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Abyss Jelly",
+   "region": "drowned",
+   "ai": "shooter_flyer",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Drowned_City/tide_priest",
+   "name": "Tide Priest",
+   "category": "Enemies/Drowned_City",
+   "png": "Enemies/Drowned_City/tide_priest.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Drowned_City/tide_priest.pxo",
+   "preview": "Animation_Previews/Enemies/Drowned_City/tide_priest.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Tide Priest",
+   "region": "drowned",
+   "ai": "shooter",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Fractured_Realm/rift_stalker",
+   "name": "Rift Stalker",
+   "category": "Enemies/Fractured_Realm",
+   "png": "Enemies/Fractured_Realm/rift_stalker.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Fractured_Realm/rift_stalker.pxo",
+   "preview": "Animation_Previews/Enemies/Fractured_Realm/rift_stalker.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Rift Stalker",
+   "region": "fractured",
+   "ai": "charger",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Fractured_Realm/chrono_wisp",
+   "name": "Chrono Wisp",
+   "category": "Enemies/Fractured_Realm",
+   "png": "Enemies/Fractured_Realm/chrono_wisp.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Fractured_Realm/chrono_wisp.pxo",
+   "preview": "Animation_Previews/Enemies/Fractured_Realm/chrono_wisp.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Chrono Wisp",
+   "region": "fractured",
+   "ai": "shooter_flyer",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Fractured_Realm/shard_colossus",
+   "name": "Shard Colossus",
+   "category": "Enemies/Fractured_Realm",
+   "png": "Enemies/Fractured_Realm/shard_colossus.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Fractured_Realm/shard_colossus.pxo",
+   "preview": "Animation_Previews/Enemies/Fractured_Realm/shard_colossus.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Shard Colossus",
+   "region": "fractured",
+   "ai": "heavy",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Last_Hour/hour_revenant",
+   "name": "Hour Revenant",
+   "category": "Enemies/Last_Hour",
+   "png": "Enemies/Last_Hour/hour_revenant.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Last_Hour/hour_revenant.pxo",
+   "preview": "Animation_Previews/Enemies/Last_Hour/hour_revenant.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Hour Revenant",
+   "region": "lasthour",
+   "ai": "walker",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Last_Hour/pendulum_eye",
+   "name": "Pendulum Eye",
+   "category": "Enemies/Last_Hour",
+   "png": "Enemies/Last_Hour/pendulum_eye.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Last_Hour/pendulum_eye.pxo",
+   "preview": "Animation_Previews/Enemies/Last_Hour/pendulum_eye.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Pendulum Eye",
+   "region": "lasthour",
+   "ai": "shooter_flyer",
+   "loop_all": true
+  },
+  {
+   "id": "Enemies/Last_Hour/void_inquisitor",
+   "name": "Void Inquisitor",
+   "category": "Enemies/Last_Hour",
+   "png": "Enemies/Last_Hour/void_inquisitor.png",
+   "pxo": "Editable_PXO_Projects/Enemies/Last_Hour/void_inquisitor.pxo",
+   "preview": "Animation_Previews/Enemies/Last_Hour/void_inquisitor.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 13,
+   "cols": 8,
+   "sheet_cols": 7,
+   "sheet_rows": 2,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     2
+    ],
+    [
+     "move",
+     3,
+     6
+    ],
+    [
+     "attack",
+     7,
+     9
+    ],
+    [
+     "damage",
+     10,
+     10
+    ],
+    [
+     "death",
+     11,
+     13
+    ]
+   ],
+   "title": "Void Inquisitor",
+   "region": "lasthour",
+   "ai": "heavy",
+   "loop_all": true
+  },
+  {
+   "id": "Bosses/Forgotten_Kingdom/hollow_king",
+   "name": "The Hollow King",
+   "category": "Bosses/Forgotten_Kingdom",
+   "png": "Bosses/Forgotten_Kingdom/hollow_king.png",
+   "pxo": "Editable_PXO_Projects/Bosses/Forgotten_Kingdom/hollow_king.pxo",
+   "preview": null,
+   "frame_size": [
+    144,
+    144
+   ],
+   "frames": 36,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 6,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     4
+    ],
+    [
+     "move",
+     5,
+     8
+    ],
+    [
+     "attack",
+     9,
+     14
+    ],
+    [
+     "special",
+     15,
+     20
+    ],
+    [
+     "damage",
+     21,
+     22
+    ],
+    [
+     "phase",
+     23,
+     28
+    ],
+    [
+     "defeat",
+     29,
+     36
+    ]
+   ],
+   "title": "The Hollow King",
+   "region": "forgotten",
+   "hp": 420,
+   "phase2": 0.5,
+   "attacks": [
+    "cleave",
+    "dash",
+    "spectral_blades"
+   ],
+   "desc": "A crown with no head beneath it. The last ruler of the Forgotten Kingdom, kept alive by a core of stolen time.",
+   "music": "boss_forgotten"
+  },
+  {
+   "id": "Bosses/Eternal_Forest/root_mother",
+   "name": "The Root Mother",
+   "category": "Bosses/Eternal_Forest",
+   "png": "Bosses/Eternal_Forest/root_mother.png",
+   "pxo": "Editable_PXO_Projects/Bosses/Eternal_Forest/root_mother.pxo",
+   "preview": null,
+   "frame_size": [
+    144,
+    144
+   ],
+   "frames": 36,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 6,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     4
+    ],
+    [
+     "move",
+     5,
+     8
+    ],
+    [
+     "attack",
+     9,
+     14
+    ],
+    [
+     "special",
+     15,
+     20
+    ],
+    [
+     "damage",
+     21,
+     22
+    ],
+    [
+     "phase",
+     23,
+     28
+    ],
+    [
+     "defeat",
+     29,
+     36
+    ]
+   ],
+   "title": "The Root Mother",
+   "region": "forest",
+   "hp": 520,
+   "phase2": 0.5,
+   "attacks": [
+    "bough_slam",
+    "spore_storm",
+    "root_spikes"
+   ],
+   "desc": "The first tree of the Eternal Forest, corrupted by spores and grief. Her roots remember every trespass.",
+   "music": "boss_forest"
+  },
+  {
+   "id": "Bosses/Burning_Depths/iron_devourer",
+   "name": "The Iron Devourer",
+   "category": "Bosses/Burning_Depths",
+   "png": "Bosses/Burning_Depths/iron_devourer.png",
+   "pxo": "Editable_PXO_Projects/Bosses/Burning_Depths/iron_devourer.pxo",
+   "preview": null,
+   "frame_size": [
+    144,
+    144
+   ],
+   "frames": 36,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 6,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     4
+    ],
+    [
+     "move",
+     5,
+     8
+    ],
+    [
+     "attack",
+     9,
+     14
+    ],
+    [
+     "special",
+     15,
+     20
+    ],
+    [
+     "damage",
+     21,
+     22
+    ],
+    [
+     "phase",
+     23,
+     28
+    ],
+    [
+     "defeat",
+     29,
+     36
+    ]
+   ],
+   "title": "The Iron Devourer",
+   "region": "depths",
+   "hp": 640,
+   "phase2": 0.5,
+   "attacks": [
+    "claw_sweep",
+    "flame_breath",
+    "eruption"
+   ],
+   "desc": "A furnace-golem that eats time-blessed steel. Its boilers burn with the fires of the Burning Depths.",
+   "music": "boss_depths"
+  },
+  {
+   "id": "Bosses/Frozen_Era/frost_widow",
+   "name": "The Frost Widow",
+   "category": "Bosses/Frozen_Era",
+   "png": "Bosses/Frozen_Era/frost_widow.png",
+   "pxo": "Editable_PXO_Projects/Bosses/Frozen_Era/frost_widow.pxo",
+   "preview": null,
+   "frame_size": [
+    144,
+    144
+   ],
+   "frames": 36,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 6,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     4
+    ],
+    [
+     "move",
+     5,
+     8
+    ],
+    [
+     "attack",
+     9,
+     14
+    ],
+    [
+     "special",
+     15,
+     20
+    ],
+    [
+     "damage",
+     21,
+     22
+    ],
+    [
+     "phase",
+     23,
+     28
+    ],
+    [
+     "defeat",
+     29,
+     36
+    ]
+   ],
+   "title": "The Frost Widow",
+   "region": "frozen",
+   "hp": 760,
+   "phase2": 0.5,
+   "attacks": [
+    "scythe_sweep",
+    "shard_fan",
+    "blizzard"
+   ],
+   "desc": "Queen of the Frozen Era, frozen at the instant of her coronation. Her brood still sleeps in the ice of her sac.",
+   "music": "boss_frozen"
+  },
+  {
+   "id": "Bosses/Drowned_City/abyssal_saint",
+   "name": "The Abyssal Saint",
+   "category": "Bosses/Drowned_City",
+   "png": "Bosses/Drowned_City/abyssal_saint.png",
+   "pxo": "Editable_PXO_Projects/Bosses/Drowned_City/abyssal_saint.pxo",
+   "preview": null,
+   "frame_size": [
+    144,
+    144
+   ],
+   "frames": 36,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 6,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     4
+    ],
+    [
+     "move",
+     5,
+     8
+    ],
+    [
+     "attack",
+     9,
+     14
+    ],
+    [
+     "special",
+     15,
+     20
+    ],
+    [
+     "damage",
+     21,
+     22
+    ],
+    [
+     "phase",
+     23,
+     28
+    ],
+    [
+     "defeat",
+     29,
+     36
+    ]
+   ],
+   "title": "The Abyssal Saint",
+   "region": "drowned",
+   "hp": 880,
+   "phase2": 0.5,
+   "attacks": [
+    "crozier_sweep",
+    "tide_vortex",
+    "bubble_barrage"
+   ],
+   "desc": "A drowned saint who bargained with what lies beneath the Drowned City. Her mask hides a tide that never rests.",
+   "music": "boss_drowned"
+  },
+  {
+   "id": "Bosses/Fractured_Realm/timeless_one",
+   "name": "The Timeless One",
+   "category": "Bosses/Fractured_Realm",
+   "png": "Bosses/Fractured_Realm/timeless_one.png",
+   "pxo": "Editable_PXO_Projects/Bosses/Fractured_Realm/timeless_one.pxo",
+   "preview": null,
+   "frame_size": [
+    144,
+    144
+   ],
+   "frames": 36,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 6,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     4
+    ],
+    [
+     "move",
+     5,
+     8
+    ],
+    [
+     "attack",
+     9,
+     14
+    ],
+    [
+     "special",
+     15,
+     20
+    ],
+    [
+     "damage",
+     21,
+     22
+    ],
+    [
+     "phase",
+     23,
+     28
+    ],
+    [
+     "defeat",
+     29,
+     36
+    ]
+   ],
+   "title": "The Timeless One",
+   "region": "fractured",
+   "hp": 1020,
+   "phase2": 0.5,
+   "attacks": [
+    "blade_sweep",
+    "clock_stop",
+    "shard_rain"
+   ],
+   "desc": "A nameless watcher of the Fractured Realm. It wears a clock for a face and time for a body, and it does not forgive.",
+   "music": "boss_fractured"
+  },
+  {
+   "id": "Bosses/Last_Hour/eternal_king",
+   "name": "The Eternal King",
+   "category": "Bosses/Last_Hour",
+   "png": "Bosses/Last_Hour/eternal_king.png",
+   "pxo": "Editable_PXO_Projects/Bosses/Last_Hour/eternal_king.pxo",
+   "preview": null,
+   "frame_size": [
+    144,
+    144
+   ],
+   "frames": 36,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 6,
+   "fps": 8,
+   "tags": [
+    [
+     "idle",
+     1,
+     4
+    ],
+    [
+     "move",
+     5,
+     8
+    ],
+    [
+     "attack",
+     9,
+     14
+    ],
+    [
+     "special",
+     15,
+     20
+    ],
+    [
+     "damage",
+     21,
+     22
+    ],
+    [
+     "phase",
+     23,
+     28
+    ],
+    [
+     "defeat",
+     29,
+     36
+    ]
+   ],
+   "title": "The Eternal King",
+   "region": "lasthour",
+   "hp": 1280,
+   "phase2": 0.5,
+   "attacks": [
+    "greatsword_sweep",
+    "final_hour",
+    "hour_blades"
+   ],
+   "desc": "The Hollow King unmasked - sovereign of the Last Hour, who broke time to rule it forever. End his hour.",
+   "music": "boss_lasthour"
+  },
+  {
+   "id": "Tilesets/Forgotten_Kingdom/forgotten_tileset",
+   "name": "Forgotten Kingdom Tileset",
+   "category": "Tilesets/Forgotten_Kingdom",
+   "png": "Tilesets/Forgotten_Kingdom/forgotten_tileset.png",
+   "pxo": "Editable_PXO_Projects/Tilesets/Forgotten_Kingdom/forgotten_tileset.pxo",
+   "preview": "Animation_Previews/Tilesets/Forgotten_Kingdom/forgotten_tileset_preview.png",
+   "frame_size": [
+    256,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "tile_size": [
+    16,
+    16
+   ],
+   "tile_count": 64,
+   "tile_names": {
+    "0": "top_left",
+    "1": "top_a",
+    "2": "top_b",
+    "3": "top_right",
+    "4": "fill_a",
+    "5": "fill_b",
+    "6": "left",
+    "7": "right",
+    "8": "bottom_left",
+    "9": "bottom",
+    "10": "bottom_right",
+    "11": "block",
+    "12": "fill_c",
+    "13": "platform_left",
+    "14": "platform_mid",
+    "15": "platform_right",
+    "16": "platform_b",
+    "17": "stair_r",
+    "18": "stair_l",
+    "19": "climb",
+    "20": "wall_top",
+    "21": "wall_a",
+    "22": "wall_b",
+    "23": "wall_crack",
+    "24": "wall_slit",
+    "25": "bg_a",
+    "26": "bg_b",
+    "27": "bg_arch",
+    "28": "pillar_top",
+    "29": "pillar_mid",
+    "30": "pillar_base",
+    "31": "window",
+    "32": "door_body",
+    "33": "door_top",
+    "34": "gate_body",
+    "35": "gate_top",
+    "36": "ruin_a",
+    "37": "ruin_b",
+    "38": "ruin_pillar",
+    "39": "ruin_arch",
+    "40": "decor_a",
+    "41": "decor_b",
+    "42": "hang_top",
+    "43": "hang_bottom",
+    "44": "fg_a",
+    "45": "fg_b",
+    "46": "anim_0",
+    "47": "anim_1",
+    "48": "anim_2",
+    "49": "anim_3",
+    "50": "glow_0",
+    "51": "glow_1",
+    "52": "crack_a",
+    "53": "crack_b",
+    "54": "spike_a",
+    "55": "spike_b",
+    "56": "liquid_top",
+    "57": "liquid_mid",
+    "58": "climb_mid",
+    "59": "banner_mid",
+    "60": "rubble_a",
+    "61": "rubble_b",
+    "62": "rune_floor",
+    "63": "secret_wall"
+   }
+  },
+  {
+   "id": "Tilesets/Eternal_Forest/forest_tileset",
+   "name": "Eternal Forest Tileset",
+   "category": "Tilesets/Eternal_Forest",
+   "png": "Tilesets/Eternal_Forest/forest_tileset.png",
+   "pxo": "Editable_PXO_Projects/Tilesets/Eternal_Forest/forest_tileset.pxo",
+   "preview": "Animation_Previews/Tilesets/Eternal_Forest/forest_tileset_preview.png",
+   "frame_size": [
+    256,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "tile_size": [
+    16,
+    16
+   ],
+   "tile_count": 64,
+   "tile_names": {
+    "0": "top_left",
+    "1": "top_a",
+    "2": "top_b",
+    "3": "top_right",
+    "4": "fill_a",
+    "5": "fill_b",
+    "6": "left",
+    "7": "right",
+    "8": "bottom_left",
+    "9": "bottom",
+    "10": "bottom_right",
+    "11": "block",
+    "12": "fill_c",
+    "13": "platform_left",
+    "14": "platform_mid",
+    "15": "platform_right",
+    "16": "platform_b",
+    "17": "stair_r",
+    "18": "stair_l",
+    "19": "climb",
+    "20": "wall_top",
+    "21": "wall_a",
+    "22": "wall_b",
+    "23": "wall_crack",
+    "24": "wall_slit",
+    "25": "bg_a",
+    "26": "bg_b",
+    "27": "bg_arch",
+    "28": "pillar_top",
+    "29": "pillar_mid",
+    "30": "pillar_base",
+    "31": "window",
+    "32": "door_body",
+    "33": "door_top",
+    "34": "gate_body",
+    "35": "gate_top",
+    "36": "ruin_a",
+    "37": "ruin_b",
+    "38": "ruin_pillar",
+    "39": "ruin_arch",
+    "40": "decor_a",
+    "41": "decor_b",
+    "42": "hang_top",
+    "43": "hang_bottom",
+    "44": "fg_a",
+    "45": "fg_b",
+    "46": "anim_0",
+    "47": "anim_1",
+    "48": "anim_2",
+    "49": "anim_3",
+    "50": "glow_0",
+    "51": "glow_1",
+    "52": "crack_a",
+    "53": "crack_b",
+    "54": "spike_a",
+    "55": "spike_b",
+    "56": "liquid_top",
+    "57": "liquid_mid",
+    "58": "climb_mid",
+    "59": "banner_mid",
+    "60": "rubble_a",
+    "61": "rubble_b",
+    "62": "rune_floor",
+    "63": "secret_wall"
+   }
+  },
+  {
+   "id": "Tilesets/Burning_Depths/depths_tileset",
+   "name": "Burning Depths Tileset",
+   "category": "Tilesets/Burning_Depths",
+   "png": "Tilesets/Burning_Depths/depths_tileset.png",
+   "pxo": "Editable_PXO_Projects/Tilesets/Burning_Depths/depths_tileset.pxo",
+   "preview": "Animation_Previews/Tilesets/Burning_Depths/depths_tileset_preview.png",
+   "frame_size": [
+    256,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "tile_size": [
+    16,
+    16
+   ],
+   "tile_count": 64,
+   "tile_names": {
+    "0": "top_left",
+    "1": "top_a",
+    "2": "top_b",
+    "3": "top_right",
+    "4": "fill_a",
+    "5": "fill_b",
+    "6": "left",
+    "7": "right",
+    "8": "bottom_left",
+    "9": "bottom",
+    "10": "bottom_right",
+    "11": "block",
+    "12": "fill_c",
+    "13": "platform_left",
+    "14": "platform_mid",
+    "15": "platform_right",
+    "16": "platform_b",
+    "17": "stair_r",
+    "18": "stair_l",
+    "19": "climb",
+    "20": "wall_top",
+    "21": "wall_a",
+    "22": "wall_b",
+    "23": "wall_crack",
+    "24": "wall_slit",
+    "25": "bg_a",
+    "26": "bg_b",
+    "27": "bg_arch",
+    "28": "pillar_top",
+    "29": "pillar_mid",
+    "30": "pillar_base",
+    "31": "window",
+    "32": "door_body",
+    "33": "door_top",
+    "34": "gate_body",
+    "35": "gate_top",
+    "36": "ruin_a",
+    "37": "ruin_b",
+    "38": "ruin_pillar",
+    "39": "ruin_arch",
+    "40": "decor_a",
+    "41": "decor_b",
+    "42": "hang_top",
+    "43": "hang_bottom",
+    "44": "fg_a",
+    "45": "fg_b",
+    "46": "anim_0",
+    "47": "anim_1",
+    "48": "anim_2",
+    "49": "anim_3",
+    "50": "glow_0",
+    "51": "glow_1",
+    "52": "crack_a",
+    "53": "crack_b",
+    "54": "spike_a",
+    "55": "spike_b",
+    "56": "liquid_top",
+    "57": "liquid_mid",
+    "58": "climb_mid",
+    "59": "banner_mid",
+    "60": "rubble_a",
+    "61": "rubble_b",
+    "62": "rune_floor",
+    "63": "secret_wall"
+   }
+  },
+  {
+   "id": "Tilesets/Frozen_Era/frozen_tileset",
+   "name": "Frozen Era Tileset",
+   "category": "Tilesets/Frozen_Era",
+   "png": "Tilesets/Frozen_Era/frozen_tileset.png",
+   "pxo": "Editable_PXO_Projects/Tilesets/Frozen_Era/frozen_tileset.pxo",
+   "preview": "Animation_Previews/Tilesets/Frozen_Era/frozen_tileset_preview.png",
+   "frame_size": [
+    256,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "tile_size": [
+    16,
+    16
+   ],
+   "tile_count": 64,
+   "tile_names": {
+    "0": "top_left",
+    "1": "top_a",
+    "2": "top_b",
+    "3": "top_right",
+    "4": "fill_a",
+    "5": "fill_b",
+    "6": "left",
+    "7": "right",
+    "8": "bottom_left",
+    "9": "bottom",
+    "10": "bottom_right",
+    "11": "block",
+    "12": "fill_c",
+    "13": "platform_left",
+    "14": "platform_mid",
+    "15": "platform_right",
+    "16": "platform_b",
+    "17": "stair_r",
+    "18": "stair_l",
+    "19": "climb",
+    "20": "wall_top",
+    "21": "wall_a",
+    "22": "wall_b",
+    "23": "wall_crack",
+    "24": "wall_slit",
+    "25": "bg_a",
+    "26": "bg_b",
+    "27": "bg_arch",
+    "28": "pillar_top",
+    "29": "pillar_mid",
+    "30": "pillar_base",
+    "31": "window",
+    "32": "door_body",
+    "33": "door_top",
+    "34": "gate_body",
+    "35": "gate_top",
+    "36": "ruin_a",
+    "37": "ruin_b",
+    "38": "ruin_pillar",
+    "39": "ruin_arch",
+    "40": "decor_a",
+    "41": "decor_b",
+    "42": "hang_top",
+    "43": "hang_bottom",
+    "44": "fg_a",
+    "45": "fg_b",
+    "46": "anim_0",
+    "47": "anim_1",
+    "48": "anim_2",
+    "49": "anim_3",
+    "50": "glow_0",
+    "51": "glow_1",
+    "52": "crack_a",
+    "53": "crack_b",
+    "54": "spike_a",
+    "55": "spike_b",
+    "56": "liquid_top",
+    "57": "liquid_mid",
+    "58": "climb_mid",
+    "59": "banner_mid",
+    "60": "rubble_a",
+    "61": "rubble_b",
+    "62": "rune_floor",
+    "63": "secret_wall"
+   }
+  },
+  {
+   "id": "Tilesets/Drowned_City/drowned_tileset",
+   "name": "Drowned City Tileset",
+   "category": "Tilesets/Drowned_City",
+   "png": "Tilesets/Drowned_City/drowned_tileset.png",
+   "pxo": "Editable_PXO_Projects/Tilesets/Drowned_City/drowned_tileset.pxo",
+   "preview": "Animation_Previews/Tilesets/Drowned_City/drowned_tileset_preview.png",
+   "frame_size": [
+    256,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "tile_size": [
+    16,
+    16
+   ],
+   "tile_count": 64,
+   "tile_names": {
+    "0": "top_left",
+    "1": "top_a",
+    "2": "top_b",
+    "3": "top_right",
+    "4": "fill_a",
+    "5": "fill_b",
+    "6": "left",
+    "7": "right",
+    "8": "bottom_left",
+    "9": "bottom",
+    "10": "bottom_right",
+    "11": "block",
+    "12": "fill_c",
+    "13": "platform_left",
+    "14": "platform_mid",
+    "15": "platform_right",
+    "16": "platform_b",
+    "17": "stair_r",
+    "18": "stair_l",
+    "19": "climb",
+    "20": "wall_top",
+    "21": "wall_a",
+    "22": "wall_b",
+    "23": "wall_crack",
+    "24": "wall_slit",
+    "25": "bg_a",
+    "26": "bg_b",
+    "27": "bg_arch",
+    "28": "pillar_top",
+    "29": "pillar_mid",
+    "30": "pillar_base",
+    "31": "window",
+    "32": "door_body",
+    "33": "door_top",
+    "34": "gate_body",
+    "35": "gate_top",
+    "36": "ruin_a",
+    "37": "ruin_b",
+    "38": "ruin_pillar",
+    "39": "ruin_arch",
+    "40": "decor_a",
+    "41": "decor_b",
+    "42": "hang_top",
+    "43": "hang_bottom",
+    "44": "fg_a",
+    "45": "fg_b",
+    "46": "anim_0",
+    "47": "anim_1",
+    "48": "anim_2",
+    "49": "anim_3",
+    "50": "glow_0",
+    "51": "glow_1",
+    "52": "crack_a",
+    "53": "crack_b",
+    "54": "spike_a",
+    "55": "spike_b",
+    "56": "liquid_top",
+    "57": "liquid_mid",
+    "58": "climb_mid",
+    "59": "banner_mid",
+    "60": "rubble_a",
+    "61": "rubble_b",
+    "62": "rune_floor",
+    "63": "secret_wall"
+   }
+  },
+  {
+   "id": "Tilesets/Fractured_Realm/fractured_tileset",
+   "name": "Fractured Realm Tileset",
+   "category": "Tilesets/Fractured_Realm",
+   "png": "Tilesets/Fractured_Realm/fractured_tileset.png",
+   "pxo": "Editable_PXO_Projects/Tilesets/Fractured_Realm/fractured_tileset.pxo",
+   "preview": "Animation_Previews/Tilesets/Fractured_Realm/fractured_tileset_preview.png",
+   "frame_size": [
+    256,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "tile_size": [
+    16,
+    16
+   ],
+   "tile_count": 64,
+   "tile_names": {
+    "0": "top_left",
+    "1": "top_a",
+    "2": "top_b",
+    "3": "top_right",
+    "4": "fill_a",
+    "5": "fill_b",
+    "6": "left",
+    "7": "right",
+    "8": "bottom_left",
+    "9": "bottom",
+    "10": "bottom_right",
+    "11": "block",
+    "12": "fill_c",
+    "13": "platform_left",
+    "14": "platform_mid",
+    "15": "platform_right",
+    "16": "platform_b",
+    "17": "stair_r",
+    "18": "stair_l",
+    "19": "climb",
+    "20": "wall_top",
+    "21": "wall_a",
+    "22": "wall_b",
+    "23": "wall_crack",
+    "24": "wall_slit",
+    "25": "bg_a",
+    "26": "bg_b",
+    "27": "bg_arch",
+    "28": "pillar_top",
+    "29": "pillar_mid",
+    "30": "pillar_base",
+    "31": "window",
+    "32": "door_body",
+    "33": "door_top",
+    "34": "gate_body",
+    "35": "gate_top",
+    "36": "ruin_a",
+    "37": "ruin_b",
+    "38": "ruin_pillar",
+    "39": "ruin_arch",
+    "40": "decor_a",
+    "41": "decor_b",
+    "42": "hang_top",
+    "43": "hang_bottom",
+    "44": "fg_a",
+    "45": "fg_b",
+    "46": "anim_0",
+    "47": "anim_1",
+    "48": "anim_2",
+    "49": "anim_3",
+    "50": "glow_0",
+    "51": "glow_1",
+    "52": "crack_a",
+    "53": "crack_b",
+    "54": "spike_a",
+    "55": "spike_b",
+    "56": "liquid_top",
+    "57": "liquid_mid",
+    "58": "climb_mid",
+    "59": "banner_mid",
+    "60": "rubble_a",
+    "61": "rubble_b",
+    "62": "rune_floor",
+    "63": "secret_wall"
+   }
+  },
+  {
+   "id": "Tilesets/Last_Hour/lasthour_tileset",
+   "name": "Last Hour Tileset",
+   "category": "Tilesets/Last_Hour",
+   "png": "Tilesets/Last_Hour/lasthour_tileset.png",
+   "pxo": "Editable_PXO_Projects/Tilesets/Last_Hour/lasthour_tileset.pxo",
+   "preview": "Animation_Previews/Tilesets/Last_Hour/lasthour_tileset_preview.png",
+   "frame_size": [
+    256,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "tile_size": [
+    16,
+    16
+   ],
+   "tile_count": 64,
+   "tile_names": {
+    "0": "top_left",
+    "1": "top_a",
+    "2": "top_b",
+    "3": "top_right",
+    "4": "fill_a",
+    "5": "fill_b",
+    "6": "left",
+    "7": "right",
+    "8": "bottom_left",
+    "9": "bottom",
+    "10": "bottom_right",
+    "11": "block",
+    "12": "fill_c",
+    "13": "platform_left",
+    "14": "platform_mid",
+    "15": "platform_right",
+    "16": "platform_b",
+    "17": "stair_r",
+    "18": "stair_l",
+    "19": "climb",
+    "20": "wall_top",
+    "21": "wall_a",
+    "22": "wall_b",
+    "23": "wall_crack",
+    "24": "wall_slit",
+    "25": "bg_a",
+    "26": "bg_b",
+    "27": "bg_arch",
+    "28": "pillar_top",
+    "29": "pillar_mid",
+    "30": "pillar_base",
+    "31": "window",
+    "32": "door_body",
+    "33": "door_top",
+    "34": "gate_body",
+    "35": "gate_top",
+    "36": "ruin_a",
+    "37": "ruin_b",
+    "38": "ruin_pillar",
+    "39": "ruin_arch",
+    "40": "decor_a",
+    "41": "decor_b",
+    "42": "hang_top",
+    "43": "hang_bottom",
+    "44": "fg_a",
+    "45": "fg_b",
+    "46": "anim_0",
+    "47": "anim_1",
+    "48": "anim_2",
+    "49": "anim_3",
+    "50": "glow_0",
+    "51": "glow_1",
+    "52": "crack_a",
+    "53": "crack_b",
+    "54": "spike_a",
+    "55": "spike_b",
+    "56": "liquid_top",
+    "57": "liquid_mid",
+    "58": "climb_mid",
+    "59": "banner_mid",
+    "60": "rubble_a",
+    "61": "rubble_b",
+    "62": "rune_floor",
+    "63": "secret_wall"
+   }
+  },
+  {
+   "id": "Backgrounds/Forgotten_Kingdom/forgotten_parallax",
+   "name": "Forgotten Kingdom Parallax Background",
+   "category": "Backgrounds/Forgotten_Kingdom",
+   "png": "Backgrounds/Forgotten_Kingdom/forgotten_composite.png",
+   "pxo": "Editable_PXO_Projects/Backgrounds/Forgotten_Kingdom/forgotten_parallax.pxo",
+   "preview": "Animation_Previews/Backgrounds/Forgotten_Kingdom/forgotten_composite_2x.png",
+   "frame_size": [
+    480,
+    270
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "layers": [
+    "L0_sky",
+    "L1_far",
+    "L2_mid",
+    "L3_near"
+   ],
+   "parallax": [
+    0.06,
+    0.25,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "id": "Backgrounds/Eternal_Forest/forest_parallax",
+   "name": "Eternal Forest Parallax Background",
+   "category": "Backgrounds/Eternal_Forest",
+   "png": "Backgrounds/Eternal_Forest/forest_composite.png",
+   "pxo": "Editable_PXO_Projects/Backgrounds/Eternal_Forest/forest_parallax.pxo",
+   "preview": "Animation_Previews/Backgrounds/Eternal_Forest/forest_composite_2x.png",
+   "frame_size": [
+    480,
+    270
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "layers": [
+    "L0_sky",
+    "L1_far",
+    "L2_mid",
+    "L3_near"
+   ],
+   "parallax": [
+    0.06,
+    0.25,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "id": "Backgrounds/Burning_Depths/depths_parallax",
+   "name": "Burning Depths Parallax Background",
+   "category": "Backgrounds/Burning_Depths",
+   "png": "Backgrounds/Burning_Depths/depths_composite.png",
+   "pxo": "Editable_PXO_Projects/Backgrounds/Burning_Depths/depths_parallax.pxo",
+   "preview": "Animation_Previews/Backgrounds/Burning_Depths/depths_composite_2x.png",
+   "frame_size": [
+    480,
+    270
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "layers": [
+    "L0_sky",
+    "L1_far",
+    "L2_mid",
+    "L3_near"
+   ],
+   "parallax": [
+    0.06,
+    0.25,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "id": "Backgrounds/Frozen_Era/frozen_parallax",
+   "name": "Frozen Era Parallax Background",
+   "category": "Backgrounds/Frozen_Era",
+   "png": "Backgrounds/Frozen_Era/frozen_composite.png",
+   "pxo": "Editable_PXO_Projects/Backgrounds/Frozen_Era/frozen_parallax.pxo",
+   "preview": "Animation_Previews/Backgrounds/Frozen_Era/frozen_composite_2x.png",
+   "frame_size": [
+    480,
+    270
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "layers": [
+    "L0_sky",
+    "L1_far",
+    "L2_mid",
+    "L3_near"
+   ],
+   "parallax": [
+    0.06,
+    0.25,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "id": "Backgrounds/Drowned_City/drowned_parallax",
+   "name": "Drowned City Parallax Background",
+   "category": "Backgrounds/Drowned_City",
+   "png": "Backgrounds/Drowned_City/drowned_composite.png",
+   "pxo": "Editable_PXO_Projects/Backgrounds/Drowned_City/drowned_parallax.pxo",
+   "preview": "Animation_Previews/Backgrounds/Drowned_City/drowned_composite_2x.png",
+   "frame_size": [
+    480,
+    270
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "layers": [
+    "L0_sky",
+    "L1_far",
+    "L2_mid",
+    "L3_near"
+   ],
+   "parallax": [
+    0.06,
+    0.25,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "id": "Backgrounds/Fractured_Realm/fractured_parallax",
+   "name": "Fractured Realm Parallax Background",
+   "category": "Backgrounds/Fractured_Realm",
+   "png": "Backgrounds/Fractured_Realm/fractured_composite.png",
+   "pxo": "Editable_PXO_Projects/Backgrounds/Fractured_Realm/fractured_parallax.pxo",
+   "preview": "Animation_Previews/Backgrounds/Fractured_Realm/fractured_composite_2x.png",
+   "frame_size": [
+    480,
+    270
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "layers": [
+    "L0_sky",
+    "L1_far",
+    "L2_mid",
+    "L3_near"
+   ],
+   "parallax": [
+    0.06,
+    0.25,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "id": "Backgrounds/Last_Hour/lasthour_parallax",
+   "name": "Last Hour Parallax Background",
+   "category": "Backgrounds/Last_Hour",
+   "png": "Backgrounds/Last_Hour/lasthour_composite.png",
+   "pxo": "Editable_PXO_Projects/Backgrounds/Last_Hour/lasthour_parallax.pxo",
+   "preview": "Animation_Previews/Backgrounds/Last_Hour/lasthour_composite_2x.png",
+   "frame_size": [
+    480,
+    270
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "layers": [
+    "L0_sky",
+    "L1_far",
+    "L2_mid",
+    "L3_near"
+   ],
+   "parallax": [
+    0.06,
+    0.25,
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "id": "Items/health_potion",
+   "name": "Health Potion",
+   "category": "Items",
+   "png": "Items/health_potion.png",
+   "pxo": "Editable_PXO_Projects/Items/health_potion.pxo",
+   "preview": "Animation_Previews/Items/health_potion.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Health Potion",
+   "kind": "item"
+  },
+  {
+   "id": "Items/temporal_crystal",
+   "name": "Temporal Energy Crystal",
+   "category": "Items",
+   "png": "Items/temporal_crystal.png",
+   "pxo": "Editable_PXO_Projects/Items/temporal_crystal.pxo",
+   "preview": "Animation_Previews/Items/temporal_crystal.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Temporal Energy Crystal",
+   "kind": "item"
+  },
+  {
+   "id": "Items/coin",
+   "name": "Ancient Coin",
+   "category": "Items",
+   "png": "Items/coin.png",
+   "pxo": "Editable_PXO_Projects/Items/coin.pxo",
+   "preview": "Animation_Previews/Items/coin.png",
+   "frame_size": [
+    12,
+    12
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 8,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Ancient Coin",
+   "kind": "item"
+  },
+  {
+   "id": "Items/ancient_key",
+   "name": "Ancient Key",
+   "category": "Items",
+   "png": "Items/ancient_key.png",
+   "pxo": "Editable_PXO_Projects/Items/ancient_key.pxo",
+   "preview": "Animation_Previews/Items/ancient_key.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 4,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Ancient Key",
+   "kind": "item"
+  },
+  {
+   "id": "Items/QuestItems/ember_ore",
+   "name": "Ember Ore",
+   "category": "Items/QuestItems",
+   "png": "Items/QuestItems/ember_ore.png",
+   "pxo": "Editable_PXO_Projects/Items/QuestItems/ember_ore.pxo",
+   "preview": "Animation_Previews/Items/QuestItems/ember_ore.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Ember Ore",
+   "kind": "item"
+  },
+  {
+   "id": "Items/QuestItems/drowned_pearl",
+   "name": "Drowned Pearl",
+   "category": "Items/QuestItems",
+   "png": "Items/QuestItems/drowned_pearl.png",
+   "pxo": "Editable_PXO_Projects/Items/QuestItems/drowned_pearl.pxo",
+   "preview": "Animation_Previews/Items/QuestItems/drowned_pearl.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Drowned Pearl",
+   "kind": "item"
+  },
+  {
+   "id": "Items/QuestItems/knight_sigil",
+   "name": "Knight's Sigil",
+   "category": "Items/QuestItems",
+   "png": "Items/QuestItems/knight_sigil.png",
+   "pxo": "Editable_PXO_Projects/Items/QuestItems/knight_sigil.pxo",
+   "preview": "Animation_Previews/Items/QuestItems/knight_sigil.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Knight's Sigil",
+   "kind": "item"
+  },
+  {
+   "id": "Items/Collectibles/lost_fragment",
+   "name": "Lost Fragment",
+   "category": "Items/Collectibles",
+   "png": "Items/Collectibles/lost_fragment.png",
+   "pxo": "Editable_PXO_Projects/Items/Collectibles/lost_fragment.pxo",
+   "preview": "Animation_Previews/Items/Collectibles/lost_fragment.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Lost Fragment",
+   "kind": "item"
+  },
+  {
+   "id": "Items/Relics/time_shard",
+   "name": "Relic: Shard of Hours",
+   "category": "Items/Relics",
+   "png": "Items/Relics/time_shard.png",
+   "pxo": "Editable_PXO_Projects/Items/Relics/time_shard.pxo",
+   "preview": "Animation_Previews/Items/Relics/time_shard.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Relic: Shard of Hours",
+   "kind": "item"
+  },
+  {
+   "id": "Items/Relics/relic_compass",
+   "name": "Relic: Wayfinder Compass",
+   "category": "Items/Relics",
+   "png": "Items/Relics/relic_compass.png",
+   "pxo": "Editable_PXO_Projects/Items/Relics/relic_compass.pxo",
+   "preview": "Animation_Previews/Items/Relics/relic_compass.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Relic: Wayfinder Compass",
+   "kind": "item"
+  },
+  {
+   "id": "Items/Relics/relic_eye",
+   "name": "Relic: Eye of Aeon",
+   "category": "Items/Relics",
+   "png": "Items/Relics/relic_eye.png",
+   "pxo": "Editable_PXO_Projects/Items/Relics/relic_eye.pxo",
+   "preview": "Animation_Previews/Items/Relics/relic_eye.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Relic: Eye of Aeon",
+   "kind": "item"
+  },
+  {
+   "id": "Armor/armor_cloak",
+   "name": "Cloak of Hours",
+   "category": "Armor",
+   "png": "Armor/armor_cloak.png",
+   "pxo": "Editable_PXO_Projects/Armor/armor_cloak.pxo",
+   "preview": "Animation_Previews/Armor/armor_cloak.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Cloak of Hours",
+   "kind": "item"
+  },
+  {
+   "id": "Armor/armor_plate",
+   "name": "Temporal Plate",
+   "category": "Armor",
+   "png": "Armor/armor_plate.png",
+   "pxo": "Editable_PXO_Projects/Armor/armor_plate.pxo",
+   "preview": "Animation_Previews/Armor/armor_plate.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Temporal Plate",
+   "kind": "item"
+  },
+  {
+   "id": "Armor/armor_boots",
+   "name": "Wanderer's Boots",
+   "category": "Armor",
+   "png": "Armor/armor_boots.png",
+   "pxo": "Editable_PXO_Projects/Armor/armor_boots.pxo",
+   "preview": "Animation_Previews/Armor/armor_boots.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Wanderer's Boots",
+   "kind": "item"
+  },
+  {
+   "id": "Weapons/sword_time",
+   "name": "Ancient Time Sword",
+   "category": "Weapons",
+   "png": "Weapons/sword_time.png",
+   "pxo": "Editable_PXO_Projects/Weapons/sword_time.pxo",
+   "preview": "Animation_Previews/Weapons/sword_time.png",
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Ancient Time Sword",
+   "kind": "item"
+  },
+  {
+   "id": "Weapons/sword_tempered",
+   "name": "Tempered Time Blade",
+   "category": "Weapons",
+   "png": "Weapons/sword_tempered.png",
+   "pxo": "Editable_PXO_Projects/Weapons/sword_tempered.pxo",
+   "preview": "Animation_Previews/Weapons/sword_tempered.png",
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Tempered Time Blade",
+   "kind": "item"
+  },
+  {
+   "id": "Weapons/sword_eternal",
+   "name": "Eternal Edge",
+   "category": "Weapons",
+   "png": "Weapons/sword_eternal.png",
+   "pxo": "Editable_PXO_Projects/Weapons/sword_eternal.pxo",
+   "preview": "Animation_Previews/Weapons/sword_eternal.png",
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Eternal Edge",
+   "kind": "item"
+  },
+  {
+   "id": "Items/Objects/chest",
+   "name": "Ancient Chest",
+   "category": "Items/Objects",
+   "png": "Items/Objects/chest.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/chest.pxo",
+   "preview": "Animation_Previews/Items/Objects/chest.png",
+   "frame_size": [
+    32,
+    32
+   ],
+   "frames": 2,
+   "cols": 2,
+   "sheet_cols": 2,
+   "sheet_rows": 1,
+   "fps": 1,
+   "tags": [
+    [
+     "closed",
+     1,
+     1
+    ],
+    [
+     "open",
+     2,
+     2
+    ]
+   ],
+   "title": "Ancient Chest",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/save_statue",
+   "name": "Save Statue",
+   "category": "Items/Objects",
+   "png": "Items/Objects/save_statue.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/save_statue.pxo",
+   "preview": "Animation_Previews/Items/Objects/save_statue.png",
+   "frame_size": [
+    32,
+    48
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Save Statue",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/checkpoint",
+   "name": "Waypoint Crystal",
+   "category": "Items/Objects",
+   "png": "Items/Objects/checkpoint.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/checkpoint.pxo",
+   "preview": "Animation_Previews/Items/Objects/checkpoint.png",
+   "frame_size": [
+    16,
+    32
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 6,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Waypoint Crystal",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/portal",
+   "name": "Region Portal",
+   "category": "Items/Objects",
+   "png": "Items/Objects/portal.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/portal.pxo",
+   "preview": "Animation_Previews/Items/Objects/portal.png",
+   "frame_size": [
+    40,
+    56
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ],
+    [
+     "loop",
+     5,
+     5
+    ],
+    [
+     "loop",
+     6,
+     6
+    ]
+   ],
+   "title": "Region Portal",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/gate_freeze",
+   "name": "Frozen Seal",
+   "category": "Items/Objects",
+   "png": "Items/Objects/gate_freeze.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/gate_freeze.pxo",
+   "preview": "Animation_Previews/Items/Objects/gate_freeze.png",
+   "frame_size": [
+    16,
+    48
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Frozen Seal",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/gate_rewind",
+   "name": "Rewind Seal",
+   "category": "Items/Objects",
+   "png": "Items/Objects/gate_rewind.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/gate_rewind.pxo",
+   "preview": "Animation_Previews/Items/Objects/gate_rewind.png",
+   "frame_size": [
+    16,
+    48
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Rewind Seal",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/gate_break",
+   "name": "Fracture Seal",
+   "category": "Items/Objects",
+   "png": "Items/Objects/gate_break.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/gate_break.pxo",
+   "preview": "Animation_Previews/Items/Objects/gate_break.png",
+   "frame_size": [
+    16,
+    48
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Fracture Seal",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/gate_shift",
+   "name": "Phase Seal",
+   "category": "Items/Objects",
+   "png": "Items/Objects/gate_shift.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/gate_shift.pxo",
+   "preview": "Animation_Previews/Items/Objects/gate_shift.png",
+   "frame_size": [
+    16,
+    48
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 5,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Phase Seal",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/pickup_health",
+   "name": "Health Mote",
+   "category": "Items/Objects",
+   "png": "Items/Objects/pickup_health.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/pickup_health.pxo",
+   "preview": "Animation_Previews/Items/Objects/pickup_health.png",
+   "frame_size": [
+    12,
+    12
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 8,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Health Mote",
+   "kind": "object"
+  },
+  {
+   "id": "Items/Objects/pickup_energy",
+   "name": "Energy Mote",
+   "category": "Items/Objects",
+   "png": "Items/Objects/pickup_energy.png",
+   "pxo": "Editable_PXO_Projects/Items/Objects/pickup_energy.pxo",
+   "preview": "Animation_Previews/Items/Objects/pickup_energy.png",
+   "frame_size": [
+    12,
+    12
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 8,
+   "tags": [
+    [
+     "loop",
+     1,
+     1
+    ],
+    [
+     "loop",
+     2,
+     2
+    ],
+    [
+     "loop",
+     3,
+     3
+    ],
+    [
+     "loop",
+     4,
+     4
+    ]
+   ],
+   "title": "Energy Mote",
+   "kind": "object"
+  },
+  {
+   "id": "Effects/vfx_sword_trail",
+   "name": "Sword Trail",
+   "category": "Effects",
+   "png": "Effects/vfx_sword_trail.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_sword_trail.pxo",
+   "preview": "Animation_Previews/Effects/vfx_sword_trail.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 5,
+   "cols": 5,
+   "sheet_cols": 5,
+   "sheet_rows": 1,
+   "fps": 24,
+   "tags": [
+    [
+     "once",
+     1,
+     5
+    ]
+   ],
+   "title": "Sword Trail",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_hit_spark",
+   "name": "Impact Spark",
+   "category": "Effects",
+   "png": "Effects/vfx_hit_spark.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_hit_spark.pxo",
+   "preview": "Animation_Previews/Effects/vfx_hit_spark.png",
+   "frame_size": [
+    32,
+    32
+   ],
+   "frames": 5,
+   "cols": 5,
+   "sheet_cols": 5,
+   "sheet_rows": 1,
+   "fps": 22,
+   "tags": [
+    [
+     "once",
+     1,
+     5
+    ]
+   ],
+   "title": "Impact Spark",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_death_motes",
+   "name": "Enemy Death Motes",
+   "category": "Effects",
+   "png": "Effects/vfx_death_motes.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_death_motes.pxo",
+   "preview": "Animation_Previews/Effects/vfx_death_motes.png",
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [
+    [
+     "once",
+     1,
+     6
+    ]
+   ],
+   "title": "Enemy Death Motes",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_heal",
+   "name": "Heal Aura",
+   "category": "Effects",
+   "png": "Effects/vfx_heal.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_heal.pxo",
+   "preview": "Animation_Previews/Effects/vfx_heal.png",
+   "frame_size": [
+    32,
+    48
+   ],
+   "frames": 5,
+   "cols": 5,
+   "sheet_cols": 5,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [
+    [
+     "once",
+     1,
+     5
+    ]
+   ],
+   "title": "Heal Aura",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_freeze_burst",
+   "name": "Freeze Burst",
+   "category": "Effects",
+   "png": "Effects/vfx_freeze_burst.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_freeze_burst.pxo",
+   "preview": "Animation_Previews/Effects/vfx_freeze_burst.png",
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 11,
+   "tags": [
+    [
+     "once",
+     1,
+     6
+    ]
+   ],
+   "title": "Freeze Burst",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_rewind_ring",
+   "name": "Rewind Ring",
+   "category": "Effects",
+   "png": "Effects/vfx_rewind_ring.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_rewind_ring.pxo",
+   "preview": "Animation_Previews/Effects/vfx_rewind_ring.png",
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [
+    [
+     "once",
+     1,
+     6
+    ]
+   ],
+   "title": "Rewind Ring",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_shift_phase",
+   "name": "Shift Phase",
+   "category": "Effects",
+   "png": "Effects/vfx_shift_phase.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_shift_phase.pxo",
+   "preview": "Animation_Previews/Effects/vfx_shift_phase.png",
+   "frame_size": [
+    48,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 13,
+   "tags": [
+    [
+     "once",
+     1,
+     6
+    ]
+   ],
+   "title": "Shift Phase",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_break_shockwave",
+   "name": "Break Shockwave",
+   "category": "Effects",
+   "png": "Effects/vfx_break_shockwave.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_break_shockwave.pxo",
+   "preview": "Animation_Previews/Effects/vfx_break_shockwave.png",
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [
+    [
+     "once",
+     1,
+     6
+    ]
+   ],
+   "title": "Break Shockwave",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_temporal_explosion",
+   "name": "Temporal Explosion",
+   "category": "Effects",
+   "png": "Effects/vfx_temporal_explosion.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_temporal_explosion.pxo",
+   "preview": "Animation_Previews/Effects/vfx_temporal_explosion.png",
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 8,
+   "cols": 8,
+   "sheet_cols": 8,
+   "sheet_rows": 1,
+   "fps": 13,
+   "tags": [
+    [
+     "once",
+     1,
+     8
+    ]
+   ],
+   "title": "Temporal Explosion",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_projectile_orb",
+   "name": "Void Orb Projectile",
+   "category": "Effects",
+   "png": "Effects/vfx_projectile_orb.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_projectile_orb.pxo",
+   "preview": "Animation_Previews/Effects/vfx_projectile_orb.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Void Orb Projectile",
+   "play_once": false
+  },
+  {
+   "id": "Effects/vfx_projectile_timebolt",
+   "name": "Time Bolt Projectile",
+   "category": "Effects",
+   "png": "Effects/vfx_projectile_timebolt.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_projectile_timebolt.pxo",
+   "preview": "Animation_Previews/Effects/vfx_projectile_timebolt.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [
+    [
+     "loop",
+     1,
+     4
+    ]
+   ],
+   "title": "Time Bolt Projectile",
+   "play_once": false
+  },
+  {
+   "id": "Effects/vfx_boss_slam",
+   "name": "Boss Ground Slam",
+   "category": "Effects",
+   "png": "Effects/vfx_boss_slam.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_boss_slam.pxo",
+   "preview": "Animation_Previews/Effects/vfx_boss_slam.png",
+   "frame_size": [
+    96,
+    48
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 12,
+   "tags": [
+    [
+     "once",
+     1,
+     6
+    ]
+   ],
+   "title": "Boss Ground Slam",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_boss_nova",
+   "name": "Boss Nova",
+   "category": "Effects",
+   "png": "Effects/vfx_boss_nova.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_boss_nova.pxo",
+   "preview": "Animation_Previews/Effects/vfx_boss_nova.png",
+   "frame_size": [
+    80,
+    80
+   ],
+   "frames": 6,
+   "cols": 6,
+   "sheet_cols": 6,
+   "sheet_rows": 1,
+   "fps": 11,
+   "tags": [
+    [
+     "once",
+     1,
+     6
+    ]
+   ],
+   "title": "Boss Nova",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_dust",
+   "name": "Dust Particles",
+   "category": "Effects",
+   "png": "Effects/vfx_dust.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_dust.pxo",
+   "preview": "Animation_Previews/Effects/vfx_dust.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 10,
+   "tags": [
+    [
+     "once",
+     1,
+     4
+    ]
+   ],
+   "title": "Dust Particles",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_embers",
+   "name": "Ember Particles",
+   "category": "Effects",
+   "png": "Effects/vfx_embers.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_embers.pxo",
+   "preview": "Animation_Previews/Effects/vfx_embers.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 9,
+   "tags": [
+    [
+     "once",
+     1,
+     4
+    ]
+   ],
+   "title": "Ember Particles",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_frost",
+   "name": "Frost Particles",
+   "category": "Effects",
+   "png": "Effects/vfx_frost.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_frost.pxo",
+   "preview": "Animation_Previews/Effects/vfx_frost.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 9,
+   "tags": [
+    [
+     "once",
+     1,
+     4
+    ]
+   ],
+   "title": "Frost Particles",
+   "play_once": true
+  },
+  {
+   "id": "Effects/vfx_motes",
+   "name": "Time Mote Particles",
+   "category": "Effects",
+   "png": "Effects/vfx_motes.png",
+   "pxo": "Editable_PXO_Projects/Effects/vfx_motes.pxo",
+   "preview": "Animation_Previews/Effects/vfx_motes.png",
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 4,
+   "cols": 4,
+   "sheet_cols": 4,
+   "sheet_rows": 1,
+   "fps": 9,
+   "tags": [
+    [
+     "once",
+     1,
+     4
+    ]
+   ],
+   "title": "Time Mote Particles",
+   "play_once": true
+  },
+  {
+   "id": "UI/Panels/panel_dark",
+   "name": "Dark Panel (9-slice)",
+   "category": "UI/Panels",
+   "png": "UI/Panels/panel_dark.png",
+   "pxo": "Editable_PXO_Projects/UI/Panels/panel_dark.pxo",
+   "preview": null,
+   "frame_size": [
+    48,
+    48
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "id": "UI/Panels/panel_ornate",
+   "name": "Ornate Panel (9-slice)",
+   "category": "UI/Panels",
+   "png": "UI/Panels/panel_ornate.png",
+   "pxo": "Editable_PXO_Projects/UI/Panels/panel_ornate.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    14,
+    14,
+    14,
+    14
+   ]
+  },
+  {
+   "id": "UI/Panels/panel_inset",
+   "name": "Inset Panel (9-slice)",
+   "category": "UI/Panels",
+   "png": "UI/Panels/panel_inset.png",
+   "pxo": "Editable_PXO_Projects/UI/Panels/panel_inset.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "UI/Panels/panel_card",
+   "name": "Card Panel (9-slice)",
+   "category": "UI/Panels",
+   "png": "UI/Panels/panel_card.png",
+   "pxo": "Editable_PXO_Projects/UI/Panels/panel_card.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "id": "UI/Buttons/btn_normal",
+   "name": "Button Normal (9-slice)",
+   "category": "UI/Buttons",
+   "png": "UI/Buttons/btn_normal.png",
+   "pxo": "Editable_PXO_Projects/UI/Buttons/btn_normal.pxo",
+   "preview": null,
+   "frame_size": [
+    32,
+    20
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    8,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "UI/Buttons/btn_hover",
+   "name": "Button Hover (9-slice)",
+   "category": "UI/Buttons",
+   "png": "UI/Buttons/btn_hover.png",
+   "pxo": "Editable_PXO_Projects/UI/Buttons/btn_hover.pxo",
+   "preview": null,
+   "frame_size": [
+    32,
+    20
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    8,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "UI/Buttons/btn_pressed",
+   "name": "Button Pressed (9-slice)",
+   "category": "UI/Buttons",
+   "png": "UI/Buttons/btn_pressed.png",
+   "pxo": "Editable_PXO_Projects/UI/Buttons/btn_pressed.pxo",
+   "preview": null,
+   "frame_size": [
+    32,
+    20
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    8,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "UI/Buttons/btn_disabled",
+   "name": "Button Disabled (9-slice)",
+   "category": "UI/Buttons",
+   "png": "UI/Buttons/btn_disabled.png",
+   "pxo": "Editable_PXO_Projects/UI/Buttons/btn_disabled.pxo",
+   "preview": null,
+   "frame_size": [
+    32,
+    20
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": [],
+   "nine_slice": [
+    8,
+    6,
+    8,
+    6
+   ]
+  },
+  {
+   "id": "UI/Slots/slot",
+   "name": "Inventory Slot",
+   "category": "UI/Slots",
+   "png": "UI/Slots/slot.png",
+   "pxo": "Editable_PXO_Projects/UI/Slots/slot.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Slots/slot_empty",
+   "name": "Inventory Slot Empty",
+   "category": "UI/Slots",
+   "png": "UI/Slots/slot_empty.png",
+   "pxo": "Editable_PXO_Projects/UI/Slots/slot_empty.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Slots/slot_selected",
+   "name": "Inventory Slot Selected",
+   "category": "UI/Slots",
+   "png": "UI/Slots/slot_selected.png",
+   "pxo": "Editable_PXO_Projects/UI/Slots/slot_selected.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Bars/bar_frame_health",
+   "name": "Health Bar Frame",
+   "category": "UI/Bars",
+   "png": "UI/Bars/bar_frame_health.png",
+   "pxo": "Editable_PXO_Projects/UI/Bars/bar_frame_health.pxo",
+   "preview": null,
+   "frame_size": [
+    84,
+    14
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Bars/bar_frame_energy",
+   "name": "Energy Bar Frame",
+   "category": "UI/Bars",
+   "png": "UI/Bars/bar_frame_energy.png",
+   "pxo": "Editable_PXO_Projects/UI/Bars/bar_frame_energy.pxo",
+   "preview": null,
+   "frame_size": [
+    84,
+    14
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Bars/boss_bar_frame",
+   "name": "Boss Bar Frame",
+   "category": "UI/Bars",
+   "png": "UI/Bars/boss_bar_frame.png",
+   "pxo": "Editable_PXO_Projects/UI/Bars/boss_bar_frame.pxo",
+   "preview": null,
+   "frame_size": [
+    176,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Bars/bar_fill_hp",
+   "name": "Health Bar Fill",
+   "category": "UI/Bars",
+   "png": "UI/Bars/bar_fill_hp.png",
+   "pxo": "Editable_PXO_Projects/UI/Bars/bar_fill_hp.pxo",
+   "preview": null,
+   "frame_size": [
+    8,
+    8
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Bars/bar_fill_energy",
+   "name": "Energy Bar Fill",
+   "category": "UI/Bars",
+   "png": "UI/Bars/bar_fill_energy.png",
+   "pxo": "Editable_PXO_Projects/UI/Bars/bar_fill_energy.pxo",
+   "preview": null,
+   "frame_size": [
+    8,
+    8
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Bars/bar_fill_boss",
+   "name": "Boss Bar Fill",
+   "category": "UI/Bars",
+   "png": "UI/Bars/bar_fill_boss.png",
+   "pxo": "Editable_PXO_Projects/UI/Bars/bar_fill_boss.pxo",
+   "preview": null,
+   "frame_size": [
+    8,
+    8
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Bars/bar_fill_cd",
+   "name": "Cooldown Overlay Fill",
+   "category": "UI/Bars",
+   "png": "UI/Bars/bar_fill_cd.png",
+   "pxo": "Editable_PXO_Projects/UI/Bars/bar_fill_cd.pxo",
+   "preview": null,
+   "frame_size": [
+    8,
+    8
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_freeze",
+   "name": "Ability Icon: Time Freeze",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_freeze.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_freeze.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_freeze_locked",
+   "name": "Ability Icon: Time Freeze (Locked)",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_freeze_locked.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_freeze_locked.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_rewind",
+   "name": "Ability Icon: Time Rewind",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_rewind.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_rewind.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_rewind_locked",
+   "name": "Ability Icon: Time Rewind (Locked)",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_rewind_locked.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_rewind_locked.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_break",
+   "name": "Ability Icon: Time Break",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_break.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_break.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_break_locked",
+   "name": "Ability Icon: Time Break (Locked)",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_break_locked.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_break_locked.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_shift",
+   "name": "Ability Icon: Time Shift",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_shift.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_shift.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Abilities/ability_shift_locked",
+   "name": "Ability Icon: Time Shift (Locked)",
+   "category": "UI/Abilities",
+   "png": "UI/Abilities/ability_shift_locked.png",
+   "pxo": "Editable_PXO_Projects/UI/Abilities/ability_shift_locked.pxo",
+   "preview": null,
+   "frame_size": [
+    24,
+    24
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_heart",
+   "name": "Icon: Heart",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_heart.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_heart.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_crystal",
+   "name": "Icon: Crystal",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_crystal.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_crystal.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_coin",
+   "name": "Icon: Coin",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_coin.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_coin.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_key",
+   "name": "Icon: Key",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_key.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_key.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_potion",
+   "name": "Icon: Potion",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_potion.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_potion.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_fragment",
+   "name": "Icon: Fragment",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_fragment.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_fragment.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_sword",
+   "name": "Icon: Sword",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_sword.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_sword.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_armor",
+   "name": "Icon: Armor",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_armor.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_armor.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_relic",
+   "name": "Icon: Relic",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_relic.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_relic.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_scroll",
+   "name": "Icon: Scroll",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_scroll.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_scroll.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_map",
+   "name": "Icon: Map",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_map.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_map.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_gear",
+   "name": "Icon: Gear",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_gear.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_gear.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_clock",
+   "name": "Icon: Clock",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_clock.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_clock.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_skull",
+   "name": "Icon: Skull",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_skull.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_skull.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_hourglass",
+   "name": "Icon: Hourglass",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_hourglass.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_hourglass.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_lock",
+   "name": "Icon: Lock",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_lock.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_lock.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Icons/ic_star",
+   "name": "Icon: Star",
+   "category": "UI/Icons",
+   "png": "UI/Icons/ic_star.png",
+   "pxo": "Editable_PXO_Projects/UI/Icons/ic_star.pxo",
+   "preview": null,
+   "frame_size": [
+    16,
+    16
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Branding/logo",
+   "name": "FRACTURED TIME Logo",
+   "category": "UI/Branding",
+   "png": "UI/Branding/logo.png",
+   "pxo": "Editable_PXO_Projects/UI/Branding/logo.pxo",
+   "preview": null,
+   "frame_size": [
+    240,
+    96
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Branding/emblem",
+   "name": "Hourglass Emblem",
+   "category": "UI/Branding",
+   "png": "UI/Branding/emblem.png",
+   "pxo": "Editable_PXO_Projects/UI/Branding/emblem.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_nox",
+   "name": "Portrait: NOX",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_nox.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_nox.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_lyra",
+   "name": "Portrait: LYRA",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_lyra.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_lyra.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_blacksmith",
+   "name": "Portrait: Bram the Blacksmith",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_blacksmith.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_blacksmith.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_merchant",
+   "name": "Portrait: Lost Merchant",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_merchant.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_merchant.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_knight",
+   "name": "Portrait: The Last Knight",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_knight.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_knight.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_hollow_king",
+   "name": "Portrait: The Hollow King",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_hollow_king.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_hollow_king.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_root_mother",
+   "name": "Portrait: The Root Mother",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_root_mother.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_root_mother.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_iron_devourer",
+   "name": "Portrait: The Iron Devourer",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_iron_devourer.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_iron_devourer.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_frost_widow",
+   "name": "Portrait: The Frost Widow",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_frost_widow.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_frost_widow.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_abyssal_saint",
+   "name": "Portrait: The Abyssal Saint",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_abyssal_saint.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_abyssal_saint.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_timeless_one",
+   "name": "Portrait: The Timeless One",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_timeless_one.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_timeless_one.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Portraits/portrait_eternal_king",
+   "name": "Portrait: The Eternal King",
+   "category": "UI/Portraits",
+   "png": "UI/Portraits/portrait_eternal_king.png",
+   "pxo": "Editable_PXO_Projects/UI/Portraits/portrait_eternal_king.pxo",
+   "preview": null,
+   "frame_size": [
+    64,
+    64
+   ],
+   "frames": 1,
+   "cols": 1,
+   "fps": 1,
+   "tags": []
+  },
+  {
+   "id": "UI/Fonts/FracturedPixel",
+   "name": "Fractured Pixel Font (TTF)",
+   "category": "UI/Fonts",
+   "png": "UI/Fonts/FracturedPixel.ttf",
+   "pxo": null,
+   "preview": null,
+   "frame_size": null,
+   "frames": 0,
+   "cols": 0,
+   "fps": 0,
+   "tags": []
+  }
+ ]
+}
