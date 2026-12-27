@@ -34,6 +34,7 @@ var boss_intro_name := ""
 var boss_intro_sub := ""
 var toasts: Array = []
 var hot: Array = []           # [Rect2, Callable] filled during _draw
+var click_x := 0.0            # x of the click being dispatched (settings sliders)
 
 # dialogue
 var dlg_speaker := ""
@@ -407,6 +408,7 @@ func _gui_input(event: InputEvent) -> void:
 		if guard > 0.0 or world == null or not world.active:
 			return
 		var mp: Vector2 = event.position
+		click_x = mp.x
 		for h in hot:
 			if (h[0] as Rect2).has_point(mp):
 				var cb: Callable = h[1]
@@ -638,10 +640,10 @@ func _draw_dialogue() -> void:
 	for i in min(lines.size(), 4):
 		Game.dt(self, 128, y, lines[i], 10, C_TEXT)
 		y += 13.0
-	# page dots / continue indicator
+	# page dots (bottom-left of the text column) / continue indicator (bottom-right)
 	var total := dlg_pages.size()
 	for i in total:
-		var dx := 548.0 - float(total - 1 - i) * 7.0
+		var dx := 128.0 + float(i) * 7.0
 		var on := i == dlg_page
 		draw_rect(Rect2(dx, 334, 4, 4), C_GOLD if on else Color(0.35, 0.32, 0.5))
 	if fmod(t_anim, 0.9) < 0.6:
@@ -685,11 +687,12 @@ func _set_click(i: int) -> void:
 		Game.save_settings()
 
 
-func _set_slider(i: int, x: float) -> void:
+func _set_slider(i: int) -> void:
+	# the drawn bar spans x 320..480 (160 px); clicks in the surrounding hot zone clamp to 0/100
 	set_sel = i
 	var keys := ["master", "music", "sfx", "amb"]
 	var k: String = keys[i]
-	Game.settings[k] = clampi(int(round((x - 320.0) / 160.0 * 100.0)), 0, 100)
+	Game.settings[k] = clampi(int(round((click_x - 320.0) / 160.0 * 100.0)), 0, 100)
 	Game.apply_audio()
 	Game.save_settings()
 
@@ -746,6 +749,7 @@ func _draw_settings() -> void:
 			_hot(Rect2(316, y - 4, 220, 22), _set_click.bind(i))
 		else:
 			Game.dt_r(self, 480, y + 1, "Esc", 10, C_DIM)
+			_hot(Rect2(316, y - 4, 220, 22), _set_click.bind(i))
 
 
 func _draw_item_frame(it: String, x: float, y: float, sz: float = 24.0) -> void:
@@ -815,11 +819,9 @@ func _draw_inv() -> void:
 		Game.dt(self, rx + 26, ry + 2, nm, 10, C_TEXT)
 		if equipped:
 			Game.dt_r(self, 566, ry + 2, "equipped", 10, C_GOLD)
-		ry += 20.0
+		ry += 18.0   # all 7 treasures stay above the coins & crystals strip at y 302
 	if not any_it:
 		Game.dt(self, rx, ry, "No treasures found yet.", 10, C_DIM)
-	if ry > 316.0:
-		pass
 	# coins & crystals strip
 	draw_texture(Game.tex("ui/ic_crystal"), Vector2(rx, 302))
 	Game.dt(self, rx + 18, 305, "%d" % int(S.crystals), 10, C_BLUE)

@@ -73,6 +73,37 @@ func tap_hud(action: String, delay: float = 0.16) -> void:
 	await get_tree().process_frame
 
 
+func _click_menu(mp: Vector2) -> void:
+	# deliver a left mouse click in logical 640x360 coordinates to the front-end menu
+	await get_tree().process_frame
+	await get_tree().process_frame
+	var ev := InputEventMouseButton.new()
+	ev.button_index = MOUSE_BUTTON_LEFT
+	ev.pressed = true
+	ev.position = mp
+	ev.global_position = mp
+	main.menu._gui_input(ev)
+
+
+func _click_hud(mp: Vector2) -> void:
+	# deliver a left mouse click in logical 640x360 coordinates to the in-game HUD
+	await get_tree().process_frame
+	await get_tree().process_frame
+	var ev := InputEventMouseButton.new()
+	ev.button_index = MOUSE_BUTTON_LEFT
+	ev.pressed = true
+	ev.position = mp
+	ev.global_position = mp
+	world.hud._gui_input(ev)
+
+
+func _bus_lin(bus_name: String) -> float:
+	var idx := AudioServer.get_bus_index(bus_name)
+	if idx < 0:
+		return -1.0
+	return db_to_linear(AudioServer.get_bus_volume_db(idx))
+
+
 func find_enemy(eid: String):
 	for e in world.enemies:
 		if is_instance_valid(e) and e.eid == eid:
@@ -134,6 +165,7 @@ func run() -> int:
 	await _test_death()
 	await _test_all_keeps_and_ending()
 	await _test_sandbox()
+	await _test_regressions()
 	_cleanup()
 	print("=== SELFTEST RESULT: %d checks, %d failures ===" % [checks, fails])
 	return 0 if fails == 0 else 1
@@ -1143,6 +1175,120 @@ func _test_sandbox() -> void:
 		check(b.phase == 2 and not b.invuln, "%s: survived phase 2 attack cycle (%d steps)" % [str(key), m])
 	# restore a clean state for cleanup
 	Game.sim_reset()
+
+
+func _test_regressions() -> void:
+	# Regression coverage for the QA-round mouse/UI fixes (hot zones filled during _draw).
+	print("[QA regressions: mouse sliders, pause settings Back, return to title]")
+	Game.sim_reset()
+	Game.sim_mode = true
+	Game.awaken_queue.clear()
+	# ------------------------------------------------------------------
+	# Front-end SETTINGS: hot zone x 344..474, drawn bar x 348..428 (80 px), row y = 96 + i*27
+	main._open_menu()
+	await wait(0.3)
+	main.menu.screen = "settings"
+	main.menu.set_sel = 0
+	main.menu.guard = 0.0
+	await get_tree().process_frame
+	await get_tree().process_frame
+	check(main.menu.hot.size() == 7, "front-end settings registers 7 mouse hot zones (got %d)" % main.menu.hot.size())
+	await _click_menu(Vector2(388.0, 100.0))
+	check(int(Game.settings.master) == 50, "front-end Master click on bar midpoint sets 50%% (got %d)" % int(Game.settings.master))
+	check(absf(_bus_lin("Master") - 0.5) < 0.01 and not AudioServer.is_bus_mute(AudioServer.get_bus_index("Master")), "Master bus gain follows the slider (%.3f linear)" % _bus_lin("Master"))
+	await _click_menu(Vector2(428.0, 127.0))
+	check(int(Game.settings.music) == 100, "front-end Music click at bar right end sets 100%% (got %d)" % int(Game.settings.music))
+	await _click_menu(Vector2(364.0, 154.0))
+	check(int(Game.settings.sfx) == 20, "front-end SFX click at 20%% of the bar sets 20%% (got %d)" % int(Game.settings.sfx))
+	await _click_menu(Vector2(408.0, 181.0))
+	check(int(Game.settings.amb) == 75, "front-end Ambience click at 75%% of the bar sets 75%% (got %d)" % int(Game.settings.amb))
+	await _click_menu(Vector2(470.0, 100.0))
+	check(int(Game.settings.master) == 100, "front-end Master click right of the bar clamps to 100%% (got %d)" % int(Game.settings.master))
+	await _click_menu(Vector2(345.0, 100.0))
+	check(int(Game.settings.master) == 0 and AudioServer.is_bus_mute(AudioServer.get_bus_index("Master")), "front-end Master click left of the bar clamps to 0%% and mutes the bus (got %d)" % int(Game.settings.master))
+	await _click_menu(Vector2(388.0, 100.0))
+	check(int(Game.settings.master) == 50 and not AudioServer.is_bus_mute(AudioServer.get_bus_index("Master")), "front-end Master click back to 50% unmutes the bus")
+	var sd: Variant = JSON.parse_string(FileAccess.get_file_as_string("user://settings.json"))
+	check(sd is Dictionary and int(sd.get("master", -1)) == 50 and int(sd.get("music", -1)) == 100 and int(sd.get("sfx", -1)) == 20 and int(sd.get("amb", -1)) == 75, "mouse slider changes are persisted to settings.json")
+	var sh0: bool = bool(Game.settings.shake)
+	await _click_menu(Vector2(400.0, 96.0 + 4.0 * 27.0 + 8.0))
+	check(bool(Game.settings.shake) == not sh0, "front-end Screen Shake row click toggles")
+	await _click_menu(Vector2(400.0, 96.0 + 4.0 * 27.0 + 8.0))
+	check(bool(Game.settings.shake) == sh0, "front-end Screen Shake toggled back")
+	await _click_menu(Vector2(400.0, 96.0 + 5.0 * 27.0 + 8.0))
+	check(str(Game.settings.touch) == "on", "front-end Touch Controls row click cycles auto -> on (%s)" % str(Game.settings.touch))
+	await _click_menu(Vector2(400.0, 96.0 + 5.0 * 27.0 + 8.0))
+	await _click_menu(Vector2(400.0, 96.0 + 5.0 * 27.0 + 8.0))
+	check(str(Game.settings.touch) == "auto", "front-end Touch Controls cycles back to auto (%s)" % str(Game.settings.touch))
+	await _click_menu(Vector2(400.0, 96.0 + 6.0 * 27.0 + 8.0))
+	check(main.menu.screen == "title", "front-end settings Back row click returns to title (%s)" % main.menu.screen)
+	# ------------------------------------------------------------------
+	# Pause: tabs y 9..31 (x 56 + i*106, w 100), System options x 210..430 y 84 + i*30 (h 24),
+	# settings rows y = 88 + i*26 (hot x 316..536, h 22), drawn bar x 320..480 (160 px)
+	Game.new_game(2)
+	Game.S.room = "forgotten_explore"
+	main._start_world()
+	world = main.world
+	world.god_mode = true
+	Game.awaken_queue.clear()
+	await wait(0.45)
+	world.hud.open_pause(4)
+	await wait(0.25)
+	check(world.hud.screen == "pause" and world.hud.tab == 4 and world.paused, "pause opens on System tab and freezes the world")
+	await _click_hud(Vector2(320.0, 156.0))
+	check(world.hud.in_settings and world.paused, "pause System 'Settings' click opens the settings panel")
+	await get_tree().process_frame
+	await get_tree().process_frame
+	check(world.hud.hot.size() == 12, "pause settings registers 12 hot zones: 5 tabs + 7 rows (got %d)" % world.hud.hot.size())
+	await _click_hud(Vector2(400.0, 93.0))
+	check(int(Game.settings.master) == 50, "pause Master click on bar midpoint sets 50%% (got %d)" % int(Game.settings.master))
+	check(absf(_bus_lin("Master") - 0.5) < 0.01, "Master bus gain follows pause slider (%.3f linear)" % _bus_lin("Master"))
+	await _click_hud(Vector2(480.0, 119.0))
+	check(int(Game.settings.music) == 100, "pause Music click at bar right end sets 100%% (got %d)" % int(Game.settings.music))
+	await _click_hud(Vector2(352.0, 145.0))
+	check(int(Game.settings.sfx) == 20, "pause SFX click at 20%% of the bar sets 20%% (got %d)" % int(Game.settings.sfx))
+	await _click_hud(Vector2(440.0, 171.0))
+	check(int(Game.settings.amb) == 75, "pause Ambience click at 75%% of the bar sets 75%% (got %d)" % int(Game.settings.amb))
+	check(absf(_bus_lin("SFX") - 0.2) < 0.01 and absf(_bus_lin("Ambience") - 0.75) < 0.01, "SFX/Ambience bus gains follow pause sliders (%.2f / %.2f)" % [_bus_lin("SFX"), _bus_lin("Ambience")])
+	await _click_hud(Vector2(530.0, 93.0))
+	check(int(Game.settings.master) == 100, "pause Master click right of the bar clamps to 100%% (got %d)" % int(Game.settings.master))
+	await _click_hud(Vector2(318.0, 93.0))
+	check(int(Game.settings.master) == 0 and AudioServer.is_bus_mute(AudioServer.get_bus_index("Master")), "pause Master click left of the bar clamps to 0%% and mutes (got %d)" % int(Game.settings.master))
+	await _click_hud(Vector2(400.0, 93.0))
+	check(int(Game.settings.master) == 50 and world.hud.set_sel == 0, "pause Master back to 50%% (got %d, selected row %d)" % [int(Game.settings.master), world.hud.set_sel])
+	var sh1: bool = bool(Game.settings.shake)
+	await _click_hud(Vector2(400.0, 88.0 + 4.0 * 26.0 + 5.0))
+	check(bool(Game.settings.shake) == not sh1, "pause Screen Shake row click toggles (%s -> %s)" % [str(sh1), str(Game.settings.shake)])
+	await _click_hud(Vector2(400.0, 88.0 + 4.0 * 26.0 + 5.0))
+	check(bool(Game.settings.shake) == sh1, "pause Screen Shake toggled back")
+	await _click_hud(Vector2(400.0, 88.0 + 5.0 * 26.0 + 5.0))
+	check(str(Game.settings.touch) == "on", "pause Touch Controls row click cycles auto -> on (%s)" % str(Game.settings.touch))
+	await _click_hud(Vector2(400.0, 88.0 + 5.0 * 26.0 + 5.0))
+	await _click_hud(Vector2(400.0, 88.0 + 5.0 * 26.0 + 5.0))
+	check(str(Game.settings.touch) == "auto", "pause Touch Controls cycles back to auto (%s)" % str(Game.settings.touch))
+	await _click_hud(Vector2(426.0, 250.0))
+	check(not world.hud.in_settings and world.hud.screen == "pause" and world.paused, "pause settings Back row click closes settings and stays paused [in_settings=%s screen=%s]" % [str(world.hud.in_settings), world.hud.screen])
+	await _click_hud(Vector2(106.0, 20.0))
+	check(world.hud.tab == 0 and not world.hud.in_settings, "tab click switches to Inventory (%d)" % world.hud.tab)
+	await _click_hud(Vector2(506.0, 20.0))
+	check(world.hud.tab == 4, "tab click switches back to System (%d)" % world.hud.tab)
+	# Return to Title via mouse on the System option: the title layer must come back visible
+	await _click_hud(Vector2(320.0, 186.0))
+	await wait(0.35)
+	check(main.world == null, "Return to Title frees the running world")
+	check(main.menu_layer != null and main.menu_layer.visible and main.menu.visible, "title layer and menu are visible after Return to Title")
+	check(main.menu.screen == "title", "menu is back on the title screen (%s)" % main.menu.screen)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	var items: Array = main.menu._title_items()
+	check(items.size() == 6 and str(items[0][1]) == "continue", "title lists CONTINUE first when a save exists (%d items)" % items.size())
+	check(main.menu.hot.size() == items.size(), "title hot zones are rebuilt after returning (%d/%d)" % [main.menu.hot.size(), items.size()])
+	var cont_r: Rect2 = main.menu.hot[0][0]
+	await _click_menu(cont_r.position + cont_r.size * 0.5)
+	await wait(0.35)
+	check(main.world != null and main.menu_layer.visible == false, "clicking CONTINUE on the restored title starts the world again")
+	world = main.world
+	check(world != null and world.rid == "forgotten_explore" and int(Game.S.slot) == 2, "CONTINUE resumed slot 2 in %s" % (str(world.rid) if world != null else "null"))
 
 
 func _cleanup() -> void:

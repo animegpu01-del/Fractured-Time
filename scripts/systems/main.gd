@@ -64,6 +64,7 @@ func _open_menu() -> void:
 		menu.continue_game.connect(_on_continue)
 		menu.quit_game.connect(func(): get_tree().quit())
 		menu.ending_done.connect(_on_ending_done)
+	menu_layer.visible = true   # Return to Title re-enters here after _start_world() hid the layer
 	menu.open_title()
 
 

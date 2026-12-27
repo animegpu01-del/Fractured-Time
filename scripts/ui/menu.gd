@@ -28,6 +28,7 @@ var guard := 0.0
 var bg_region := "forgotten"
 var _prev_keys: Dictionary = {}
 var _raw_now: Dictionary = {}
+var click_x := 0.0            # x of the click being dispatched (settings sliders)
 
 
 func _ready() -> void:
@@ -221,6 +222,7 @@ func _gui_input(event: InputEvent) -> void:
 		return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
 		var mp: Vector2 = event.position
+		click_x = mp.x
 		for h in hot:
 			if (h[0] as Rect2).has_point(mp):
 				(h[1] as Callable).call()
@@ -269,10 +271,11 @@ func _cap_click(i: int) -> void:
 		screen = "title"; guard = 0.15; Game.sfx("ui_back", -4.0); Game.save_settings()
 
 
-func _set_slider(i: int, x: float, origin_x: float) -> void:
+func _set_slider(i: int) -> void:
+	# the drawn bar spans x 348..428 (80 px); clicks in the surrounding hot zone clamp to 0/100
 	set_sel = i
 	var keys := ["master", "music", "sfx", "amb"]
-	Game.settings[keys[i]] = clampi(int(round((x - origin_x) / 160.0 * 100.0)), 0, 100)
+	Game.settings[keys[i]] = clampi(int(round((click_x - 348.0) / 80.0 * 100.0)), 0, 100)
 	Game.apply_audio()
 	Game.save_settings()
 
@@ -416,7 +419,7 @@ func _draw_settings() -> void:
 			draw_rect(Rect2(348, y + 3, floor(80.0 * v / 100.0), 9), Color(0.55, 0.82, 1.0, 0.95))
 			_frame(Rect2(348, y + 3, 80, 9), Color(0.45, 0.42, 0.62), 1.0)
 			Game.dt_r(self, 454, y + 2, "%d%%" % v, 10, C_TEXT)
-			_hot(Rect2(344, y - 4, 130, 23), _set_slider.bind(i, 348.0))
+			_hot(Rect2(344, y - 4, 130, 23), _set_slider.bind(i))
 		elif i == 4:
 			Game.dt_r(self, 440, y + 2, "ON" if bool(Game.settings.shake) else "OFF", 10, C_GREEN if bool(Game.settings.shake) else C_RED)
 			_hot(Rect2(344, y - 4, 130, 23), _cap_click.bind(i))
